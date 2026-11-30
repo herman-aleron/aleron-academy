@@ -274,9 +274,9 @@ const COUPON = (() => { const v = new URLSearchParams(location.search).get('coup
 const buyHref = (t, lvl, dflt) => COUPON && PID[t] && PID[t][lvl] ? PURCHASE + PID[t][lvl] + '&coupon_code=' + encodeURIComponent(COUPON) : dflt;
 const COURSES = {
   stopping: { name: 'Fire Stopping', ids: { theory: '809004/testa-s1s2', practical: '809371/1-fire-stopping-and-penetration-sealing-only-theory', nvq: '809372/1-fire-stopping-and-penetration-sealing-theorypractice-on-site' },
-    price: { theory: 149, practical: 499, nvq: 1399 }, upg: [['Theory → Practical', 350], ['Theory → Practical + NVQ', 1250], ['Practical → NVQ', 900]] },
+    price: { theory: 199, practical: 599, nvq: 1799 }, upg: [['Theory → Practical', 400], ['Theory → Practical + NVQ', 1600], ['Practical → NVQ', 1200]] },
   doors:    { name: 'Fire Doors', ids: { theory: '809303/1-fire-doors-installer-only-theory', practical: '809369/1-fire-doors-only-theory', nvq: '809370/1-fire-doors-theorypractice-on-site' },
-    price: { theory: 149, practical: 799, nvq: 1699 }, upg: [['Theory → Practical', 650], ['Theory → Practical + NVQ', 1550], ['Practical → NVQ', 900]] }
+    price: { theory: 199, practical: 899, nvq: 2099 }, upg: [['Theory → Practical', 700], ['Theory → Practical + NVQ', 1900], ['Practical → NVQ', 1200]] }
 };
 const MODULES = {
   fundamentals: { t: 'Fundamentals of passive fire protection', d: 'Shared by both programmes. How fire spreads and how compartmentation stops it, reading drawings and fire ratings, working safely on site and keeping records others can check.',
