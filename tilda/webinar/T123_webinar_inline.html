@@ -216,7 +216,7 @@
 
 </main>
 <a class="button sticky-cta" id="sticky-cta" href="#register"><span>Book my <b class="free">FREE</b> place</span> <span aria-hidden="true">↗</span></a>
-<footer><div class="wrap"><span>© 2026 Aleron Fire Protection Limited</span><a href="https://fire-proof.co.uk/academy/" target="_blank" rel="noopener noreferrer">Aleron Academy</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Aleron Fire Protection Limited</span><span class="legal-links"><a href="#" data-terms>Terms</a> · <a href="#" data-privacy>Privacy policy</a> · <a href="https://fire-proof.co.uk/academy/" target="_blank" rel="noopener noreferrer">Aleron Academy</a></span></div></footer>
 
 </div>
 <script>
@@ -278,7 +278,8 @@ async function sendLead(fields, subject) {
   if (!r.ok || !(j.success === true || j.success === 'true')) throw new Error(j.message || r.status);
 }
 
-const PRIVACY_URL = 'https://fire-proof.co.uk/privacy-policy';           // link to the privacy policy
+const TERMS_URL = 'https://herman-aleron.github.io/aleron-academy/legal/terms.html';
+const PRIVACY_URL = 'https://herman-aleron.github.io/aleron-academy/legal/privacy.html'; // TEMP: GitHub Pages copy; switch to aleron.co.uk/academy-privacy-policy when the Tilda page exists (t177)           // link to the privacy policy
 
 /* ===== dates on the page ===== */
 const start = new Date(WEBINAR.start), end = new Date(start.getTime() + WEBINAR.durationMin * 60000);
@@ -292,6 +293,7 @@ document.querySelectorAll('[data-time]').forEach(e => e.textContent = time);
 document.querySelectorAll('[data-duration]').forEach(e => e.textContent = WEBINAR.durationMin);
 document.querySelectorAll('[data-full]').forEach(e => e.textContent = `${dLong} ${year}, ${time} UK time`);
 document.querySelectorAll('[data-privacy]').forEach(e => { e.href = PRIVACY_URL; e.target = '_blank'; e.rel = 'noopener'; });
+document.querySelectorAll('[data-terms]').forEach(e => { e.href = TERMS_URL; e.target = '_blank'; e.rel = 'noopener'; });
 
 /* ===== calendar links ===== */
 const stamp = d => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
