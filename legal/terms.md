@@ -117,15 +117,26 @@ The practical day and the NVQ assessment are services. If you cancel within 14 d
 
 If you asked for a service to start within the 14 days and then cancel, we will deduct a fair amount for what we have already provided. Once the practical day or the NVQ certification has started, we cannot refund it. The NVQ certification starts when we register you with our assessment partner, because the registration and assessment fee is then non-refundable.
 
-| **What you bought** | **Cancel within 14 days**                                                                                                     | **Cancel after 14 days**                                                                                                                                                                 |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Theory              | No refund (your online access starts when you pay)                                                                            | No refund                                                                                                                                                                                |
-| Theory + Practical  | Refund of the Practical part, if the practical day has not yet taken place                                                    | Refund of the Practical part if the practical day is more than 14 days away, minus a £200 processing fee                                                                                 |
-| NVQ Level 2         | Refund of the Practical and NVQ parts, if the practical day has not yet taken place and the NVQ certification has not started | Refund of the Practical and NVQ parts if the practical day is more than 14 days away, minus a £200 processing fee. No refund once the practical day or the NVQ certification has started |
+What you can get back depends on what you bought:
+
+### Theory
+
+- **Cancel within 14 days:** No refund (your online access starts when you pay)
+- **Cancel after 14 days:** No refund
+
+### Theory + Practical
+
+- **Cancel within 14 days:** Refund of the Practical part, if the practical day has not yet taken place
+- **Cancel after 14 days:** Refund of the Practical part if the practical day is more than 14 days away, minus a £200 processing fee
+
+### NVQ Level 2
+
+- **Cancel within 14 days:** Refund of the Practical and NVQ parts, if the practical day has not yet taken place and the NVQ certification has not started
+- **Cancel after 14 days:** Refund of the Practical and NVQ parts if the practical day is more than 14 days away, minus a £200 processing fee. No refund once the practical day or the NVQ certification has started
 
 ## After 14 days
 
-After the 14 days, you cannot cancel the online course for a refund, except where we fail to provide what you paid for (see section 10 of our Terms and Conditions). If you bought Theory + Practical or the NVQ package and your practical day is more than 14 days away, you can still cancel the Practical and NVQ parts: we refund them minus a £200 processing fee, as shown in the table. You can still move your practical day once, free of charge, if you tell us at least 48 hours before.
+After the 14 days, you cannot cancel the online course for a refund, except where we fail to provide what you paid for (see section 10 of our Terms and Conditions). If you bought Theory + Practical or the NVQ package and your practical day is more than 14 days away, you can still cancel the Practical and NVQ parts: we refund them minus a £200 processing fee, as set out above. You can still move your practical day once, free of charge, if you tell us at least 48 hours before.
 
 If you cancel 14 days or less before your practical day, we cannot refund the Practical part, because your place and the trainer are already arranged. If your NVQ certification has not started, we still refund the NVQ part, minus the £200 processing fee.
 
