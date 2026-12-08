@@ -1,0 +1,22 @@
+<!-- Aleron Academy - programme overview, live from GitHub (herman-aleron/aleron-academy, folder programme/).
+     Put this code into ONE T123 block on the page and publish once.
+     The page runs in an iframe, so its styles cannot affect the site header, footer or other blocks.
+     Later changes pushed to GitHub appear on the site within ~10 minutes, no Tilda republish. -->
+<iframe id="aleron-po" title="Aleron Academy programme overview"
+  src="https://herman-aleron.github.io/aleron-academy/programme/"
+  style="display:block;width:100%;height:4000px;border:0;overflow:hidden" scrolling="no"></iframe>
+<script>
+(function () {
+  var ORIGIN = 'https://herman-aleron.github.io';
+  var HEADER = 80; // px kept free for the fixed site menu when jumping to a section
+  var f = document.getElementById('aleron-po');
+  window.addEventListener('message', function (e) {
+    if (e.origin !== ORIGIN || !e.data || e.source !== f.contentWindow) return;
+    if (e.data.type === 'aleron-po-height' && e.data.h > 0) f.style.height = Math.ceil(e.data.h) + 'px';
+    if (e.data.type === 'aleron-po-scroll') {
+      var top = f.getBoundingClientRect().top + window.pageYOffset + e.data.y - HEADER;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+  });
+})();
+</script>
