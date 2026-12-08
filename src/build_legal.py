@@ -8,8 +8,8 @@ import os, re, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://herman-aleron.github.io/aleron-academy/'
 # Public addresses of the legal pages. Now: GitHub Pages copies (work immediately).
-# Privacy: final Tilda page is live. Terms: still the GitHub Pages copy; when aleron.co.uk/academy-terms-and-conditions exists (t177), put it here, rebuild, push.
-TERMS_URL   = BASE + 'legal/terms.html'
+# Both final Tilda pages are live (Privacy and Terms on aleron.co.uk).
+TERMS_URL   = 'https://aleron.co.uk/academy-terms-and-conditions'
 PRIVACY_URL = 'https://aleron.co.uk/academy-privacy-policy'
 PAGES = {
     'terms':   dict(title='Terms, Cancellation Policy and Complaints | Aleron Academy', h='Terms and Conditions',

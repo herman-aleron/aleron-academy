@@ -264,8 +264,8 @@ async function sendLead(fields, subject) {
   if (!r.ok || !(j.success === true || j.success === 'true')) throw new Error(j.message || r.status);
 }
 
-const LEGAL = 'https://herman-aleron.github.io/aleron-academy/legal/'; // TEMP: GitHub Pages copies; switch to aleron.co.uk/academy-* when the Tilda pages exist (t177)
-const LINKS = { privacy: 'https://aleron.co.uk/academy-privacy-policy', terms: LEGAL + 'terms.html#terms', cancellation: LEGAL + 'terms.html#cancellation', complaints: LEGAL + 'terms.html#complaints' };
+const TERMS = 'https://aleron.co.uk/academy-terms-and-conditions';
+const LINKS = { privacy: 'https://aleron.co.uk/academy-privacy-policy', terms: TERMS + '#terms', cancellation: TERMS + '#cancellation', complaints: TERMS + '#complaints' };
 const WEBINAR_URL = 'https://claude.ai/artifact/SiL1b3CvUtGA6mt6aJnUHp'; // TEMP: preview link. Replace with the live webinar page URL
 const TEACHABLE = 'https://aleron-academy.teachable.com/l/bundle/';
 /* Promo code: ?coupon_code=CODE on this page -> Buy buttons go straight to Teachable checkout with the code applied */

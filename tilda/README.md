@@ -49,8 +49,7 @@
 
 
 ## Legal pages (Terms, Cancellation, Complaints, Privacy)
-- Texts: `legal/terms.md` (Terms + Cancellation and Refund + Complaints, one page with anchors `#terms`, `#cancellation`, `#complaints`) and `legal/privacy.md`. Edit the text there.
-- Build: `python3 src/build_legal.py` (needs pandoc) -> `legal/*.html` (standalone, live on GitHub Pages), `live/terms.html`, `live/privacy.html` (T123 fragments), `tilda/loader_terms.html`, `tilda/loader_privacy.html`.
-- Now the landings link to `https://herman-aleron.github.io/aleron-academy/legal/terms.html` and `.../privacy.html`.
-- When the Tilda pages are created (t177): put `loader_terms.html` / `loader_privacy.html` into one T123 block of a blank page at `aleron.co.uk/academy-terms-and-conditions` and `/academy-privacy-policy`; then change `TERMS_URL`/`PRIVACY_URL` in `src/build_legal.py`, the `LEGAL` constant in `src/courses/page.html` and `TERMS_URL`/`PRIVACY_URL` in `src/webinar/page.html`, rebuild and push.
-- `build_tilda.py` reads `/home/claude/course/page.html` and `/home/claude/lp/page.html` and writes to `/mnt/user-data/outputs/tilda/`: copy `src/*/page.html` there first and copy the result back into `tilda/` (done in this session).
+- Texts: `legal/terms.md` (Terms + Cancellation and Refund + Complaints, one page, anchors `#terms`, `#cancellation`, `#complaints`) and `legal/privacy.md`. No tables (Tilda). Edit the text there.
+- Build: `python3 src/build_legal.py` (needs pandoc) -> `legal/*.html` (standalone copy on GitHub Pages), `live/terms.html`, `live/privacy.html` (T123 fragments), `tilda/loader_terms.html`, `tilda/loader_privacy.html`.
+- Final pages (since 08.12.2026): https://aleron.co.uk/academy-terms-and-conditions and https://aleron.co.uk/academy-privacy-policy. Both landings link there (`LINKS`/`TERMS` in `src/courses/page.html`, `TERMS_URL`/`PRIVACY_URL` in `src/webinar/page.html`, `TERMS_URL`/`PRIVACY_URL` in `src/build_legal.py`).
+- `build_tilda.py` reads `/home/claude/course/page.html` and `/home/claude/lp/page.html` and writes to `/mnt/user-data/outputs/tilda/`: copy `src/*/page.html` there first and copy the result back into `tilda/`.
