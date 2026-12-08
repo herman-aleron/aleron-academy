@@ -60,13 +60,11 @@ Travel and accommodation are not included: you arrange and pay for them. We run 
 
 You can ask us to move your practical place to another learner who meets section 4 and has completed the Theory course. This is free of charge if you ask at least 10 working days before the day and before your NVQ certification has started. Book and take your practical day within 12 months of buying, and complete your NVQ within 12 months of buying. If you need more time, ask us before the time ends.
 
-## 9. NVQ assessment and guarantees
+## 9. NVQ assessment and contract placement
 
 The NVQ is assessed by an independent assessor through an approved NVQ centre, and the certificate is issued by the awarding organisation. The assessor makes one visit to a live site, where you are observed installing passive fire protection. For the visit you need a signed copy of the risk assessment and method statement (RAMS) or safe system of work for the job, all the PPE it requires and a safe work area. If we need any other documents, we will tell you in advance. The practical day at our training facility does not replace this visit. The time it takes depends on how quickly the site visit can be arranged; most learners finish within 2 months. Your NVQ certification starts when we register you with our assessment partner. If the site or the assessor has to move the visit, we will rearrange it free of charge and agree the new date with you. If the visit is stopped or cancelled because of you, a further visit may cost extra.
 
-Contract placement: when you have successfully achieved the NVQ Level 2 through the NVQ Level 2 package, we guarantee to provide you with contract placement opportunities with our partners.
-
-Contract placement means opportunities with our partners. It is not a promise of a contract, a job or a level of pay. Passing the NVQ is not guaranteed, and any earnings figures we show are examples only. If the assessor decides that you need more time to reach the standard, we arrange a further visit and tell you the cost first.
+**Contract placement:** when you have successfully achieved the NVQ Level 2 through the NVQ Level 2 package, we will refer you for contract placement opportunities with our partners. It is not a promise of a contract, employment, a job or a level of pay. Passing the NVQ is not guaranteed, and any earnings figures we show are examples only. If the assessor decides that you need more time to reach the standard, we arrange a further visit and tell you the cost first.
 
 ## 10. If something goes wrong
 
