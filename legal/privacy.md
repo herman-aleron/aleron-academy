@@ -12,16 +12,71 @@ This policy covers Aleron Academy. Our general website privacy policy at aleron.
 
 ## 2. What information we collect and why
 
-| **When**                         | **What we collect and why**                                                                                                                                                                                                                                                                                                                                                                                                                               | **Our legal basis**                                                                                                                                     |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| You register for a webinar       | **We collect:** your name, email, phone number, your experience in the industry, how you found us (for example the advert or link you came from) and a record of your consent. **We use it to:** give you your place, send the joining link and reminders, send you the recording, and tell you about Aleron Academy courses.                                                                                                                             | Joining link and reminders: our legitimate interests in running the event you asked to attend. Emails, calls and texts about our courses: your consent. |
-| You send us an enquiry           | **We collect:** your name, email, phone number if you give one, your company, team size, the course or route you are interested in, whether your company is CITB registered, and your message. **We use it to:** reply to you and, for teams, prepare a quote.                                                                                                                                                                                            | A step you ask us to take before a contract, and our legitimate interests in answering business enquiries. Marketing: your consent.                     |
-| You buy a course                 | **We collect:** your name, email, billing details, what you bought, the price, any promo code, confirmation of your payment, and your confirmation that your online access can start now. Your card details go to the payment provider through our course platform: we do not see or keep your full card number. **We use it to:** take payment, give you access, issue receipts, deal with cancellations, refunds and complaints, and keep our accounts. | Contract. Legal obligation (tax and accounting). Our legitimate interests in dealing with disputes.                                                     |
-| You study on our course platform | **We collect:** your account details, course progress, quiz and exam results, your certificate details (name, course, date and certificate number) and any work you upload. **We use it to:** run your course, mark your assessments, issue your certificate or diploma and support you.                                                                                                                                                                  | Contract. Our legitimate interests in keeping a record so that we can confirm your certificate.                                                         |
-| You come to a practical day      | **We collect:** your attendance, a check of your photo ID on the day, our assessment of your work, and anything we must record for health and safety, such as an accident or a decision that someone is not fit to work safely. **We use it to:** run the day safely, assess your work and award your diploma.                                                                                                                                            | Contract. Legal obligation (health and safety). Our legitimate interests in keeping people safe.                                                        |
-| You take the NVQ                 | **We collect and share with our assessment partner and the awarding organisation:** the details they need to register and assess you, your assessment evidence and results, and the live site where the assessor sees you work. **We use it to:** register you, arrange your site visit, and obtain your NVQ certificate.                                                                                                                                 | Contract.                                                                                                                                               |
-| We contact you                   | **We collect:** your name and contact details, and a record of what you agreed to receive and when. **We use it to:** send you service messages about what you bought, and, if you agreed, marketing emails, calls and texts.                                                                                                                                                                                                                             | Service messages: contract and our legitimate interests. Marketing: your consent.                                                                       |
-| You visit our web pages          | **We collect:** your IP address, device and browser details, the pages you view, the buttons you click, how far you scroll and how long you stay, and the advert or link you came from. **We use it to:** make the pages work, keep them secure, understand how they are used and measure how well our adverts work.                                                                                                                                      | Pages that work and stay secure: our legitimate interests. Advertising cookies and the Meta Pixel: your consent.                                        |
+What we collect depends on how you deal with us. For each situation below we say what we collect, what we use it for and our legal basis under UK data protection law.
+
+### You register for a webinar
+
+**We collect:** your name, email, phone number, your experience in the industry, how you found us (for example the advert or link you came from) and a record of your consent.
+
+**We use it to:** give you your place, send the joining link and reminders, send you the recording, and tell you about Aleron Academy courses.
+
+**Our legal basis:** Joining link and reminders: our legitimate interests in running the event you asked to attend. Emails, calls and texts about our courses: your consent.
+
+### You send us an enquiry
+
+**We collect:** your name, email, phone number if you give one, your company, team size, the course or route you are interested in, whether your company is CITB registered, and your message.
+
+**We use it to:** reply to you and, for teams, prepare a quote.
+
+**Our legal basis:** A step you ask us to take before a contract, and our legitimate interests in answering business enquiries. Marketing: your consent.
+
+### You buy a course
+
+**We collect:** your name, email, billing details, what you bought, the price, any promo code, confirmation of your payment, and your confirmation that your online access can start now. Your card details go to the payment provider through our course platform: we do not see or keep your full card number.
+
+**We use it to:** take payment, give you access, issue receipts, deal with cancellations, refunds and complaints, and keep our accounts.
+
+**Our legal basis:** Contract. Legal obligation (tax and accounting). Our legitimate interests in dealing with disputes.
+
+### You study on our course platform
+
+**We collect:** your account details, course progress, quiz and exam results, your certificate details (name, course, date and certificate number) and any work you upload.
+
+**We use it to:** run your course, mark your assessments, issue your certificate or diploma and support you.
+
+**Our legal basis:** Contract. Our legitimate interests in keeping a record so that we can confirm your certificate.
+
+### You come to a practical day
+
+**We collect:** your attendance, a check of your photo ID on the day, our assessment of your work, and anything we must record for health and safety, such as an accident or a decision that someone is not fit to work safely.
+
+**We use it to:** run the day safely, assess your work and award your diploma.
+
+**Our legal basis:** Contract. Legal obligation (health and safety). Our legitimate interests in keeping people safe.
+
+### You take the NVQ
+
+**We collect, and share with our assessment partner and the awarding organisation:** the details they need to register and assess you, your assessment evidence and results, and the live site where the assessor sees you work.
+
+**We use it to:** register you, arrange your site visit, and obtain your NVQ certificate.
+
+**Our legal basis:** Contract.
+
+### We contact you
+
+**We collect:** your name and contact details, and a record of what you agreed to receive and when.
+
+**We use it to:** send you service messages about what you bought, and, if you agreed, marketing emails, calls and texts.
+
+**Our legal basis:** Service messages: contract and our legitimate interests. Marketing: your consent.
+
+### You visit our web pages
+
+**We collect:** your IP address, device and browser details, the pages you view, the buttons you click, how far you scroll and how long you stay, and the advert or link you came from.
+
+**We use it to:** make the pages work, keep them secure, understand how they are used and measure how well our adverts work.
+
+**Our legal basis:** Pages that work and stay secure: our legitimate interests. Advertising cookies and the Meta Pixel: your consent.
 
 If you tell us about a health condition or disability, for example so that we can adjust your practical day, we use that only to keep you safe and to adjust the training, and only with your explicit consent. We do not ask for it.
 
@@ -49,16 +104,16 @@ Some of these providers store or access information outside the UK, including in
 
 ## 5. How long we keep your information
 
-| **Information**                                                                 | **How long we keep it**                                                                                                                             |
-|---------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Payments, invoices, refunds and cancellations                                   | 6 years after the end of the financial year in which you bought, as the law requires for company accounts.                                          |
-| Learner records: progress, results, certificates, practical day and NVQ records | 6 years from the date you bought, which is the time limit for contract claims in England and Wales.                                                 |
-| Webinar registrations where you did not buy                                     | 12 months after the webinar, or until you withdraw your consent if that is sooner.                                                                  |
-| The webinar recording                                                           | 12 months after the webinar. It may include your name or a question you asked.                                                                      |
-| Enquiries and emails where you did not buy                                      | 12 months after we last contacted each other.                                                                                                       |
-| Complaints                                                                      | 6 years after the complaint is closed.                                                                                                              |
-| Your marketing choices                                                          | Until you withdraw your consent. We then keep only your email address on a list of people we must not contact, so that we do not contact you again. |
-| Website visit data                                                              | Up to 14 months.                                                                                                                                    |
+We keep your information only as long as we need it:
+
+- **Payments, invoices, refunds and cancellations:** 6 years after the end of the financial year in which you bought, as the law requires for company accounts.
+- **Learner records: progress, results, certificates, practical day and NVQ records:** 6 years from the date you bought, which is the time limit for contract claims in England and Wales.
+- **Webinar registrations where you did not buy:** 12 months after the webinar, or until you withdraw your consent if that is sooner.
+- **The webinar recording:** 12 months after the webinar. It may include your name or a question you asked.
+- **Enquiries and emails where you did not buy:** 12 months after we last contacted each other.
+- **Complaints:** 6 years after the complaint is closed.
+- **Your marketing choices:** Until you withdraw your consent. We then keep only your email address on a list of people we must not contact, so that we do not contact you again.
+- **Website visit data:** Up to 14 months.
 
 When the time is up, we delete your information or make it anonymous.
 
