@@ -270,15 +270,15 @@ const TERMS = 'https://aleron.co.uk/academy-terms-and-conditions';
 const LINKS = { privacy: 'https://aleron.co.uk/academy-privacy-policy', terms: TERMS + '#terms', cancellation: TERMS + '#cancellation', complaints: TERMS + '#complaints' };
 const WEBINAR_URL = 'https://claude.ai/artifact/SiL1b3CvUtGA6mt6aJnUHp'; // TEMP: preview link. Replace with the live webinar page URL
 const TEACHABLE = 'https://aleron-academy.teachable.com/l/bundle/';
-/* Promo code: ?coupon_code=CODE on this page -> Buy buttons go straight to Teachable checkout with the code applied */
+/* Buy buttons go straight to the Teachable checkout of the new collections (11.12.2026); ?coupon_code=CODE on this page is passed on */
 const PURCHASE = 'https://aleron-academy.teachable.com/purchase?product_id=';
-const PID = { stopping: { theory: '6890905', practical: '6890910', nvq: '6890912' }, doors: { theory: '6890908', practical: '6890911', nvq: '6890914' } };
+const PID = { stopping: { theory: '6964716', practical: '6964719', nvq: '6964723' }, doors: { theory: '6964718', practical: '6964722', nvq: '6964725' } };
 const COUPON = (() => { const v = new URLSearchParams(location.search).get('coupon_code') || ''; return /^[A-Za-z0-9_-]{2,40}$/.test(v) ? v : ''; })();
-const buyHref = (t, lvl, dflt) => COUPON && PID[t] && PID[t][lvl] ? PURCHASE + PID[t][lvl] + '&coupon_code=' + encodeURIComponent(COUPON) : dflt;
+const buyHref = (t, lvl, dflt) => PID[t] && PID[t][lvl] ? PURCHASE + PID[t][lvl] + (COUPON ? '&coupon_code=' + encodeURIComponent(COUPON) : '') : dflt;
 const COURSES = {
-  stopping: { name: 'Fire Stopping', ids: { theory: '809004/testa-s1s2', practical: '809371/1-fire-stopping-and-penetration-sealing-only-theory', nvq: '809372/1-fire-stopping-and-penetration-sealing-theorypractice-on-site' },
+  stopping: { name: 'Fire Stopping', ids: { theory: '836019', practical: '836021', nvq: '836023' },
     price: { theory: 199, practical: 599, nvq: 1799 }, upg: [['Theory → Practical', 400], ['Theory → Practical + NVQ', 1600], ['Practical → NVQ', 1200]] },
-  doors:    { name: 'Fire Doors', ids: { theory: '809303/1-fire-doors-installer-only-theory', practical: '809369/1-fire-doors-only-theory', nvq: '809370/1-fire-doors-theorypractice-on-site' },
+  doors:    { name: 'Fire Doors', ids: { theory: '836020', practical: '836022', nvq: '836024' },
     price: { theory: 199, practical: 899, nvq: 2099 }, upg: [['Theory → Practical', 700], ['Theory → Practical + NVQ', 1900], ['Practical → NVQ', 1200]] }
 };
 const MODULES = {
