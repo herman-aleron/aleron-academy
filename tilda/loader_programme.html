@@ -20,6 +20,22 @@
     }
     return 0;
   }
+  // a site menu laid over the top of the page (Tilda overlay header) would hide the start of the programme:
+  // measure it and push the programme down by that much
+  function overlap() {
+    if (window.pageYOffset > 5) return;
+    f.style.marginTop = '0px';
+    var r = f.getBoundingClientRect();
+    if (r.top > window.innerHeight) return;
+    var el = document.elementFromPoint(r.left + r.width / 2, Math.max(0, r.top) + 2), b = 0;
+    while (el && el !== f && el !== document.body && el !== document.documentElement) {
+      var p = getComputedStyle(el).position;
+      if (p === 'fixed' || p === 'absolute' || p === 'sticky') b = Math.max(b, el.getBoundingClientRect().bottom);
+      el = el.parentElement;
+    }
+    var gap = b - r.top;
+    if (gap > 0 && gap < 400) f.style.marginTop = Math.ceil(gap) + 'px';
+  }
   var queued = false;
   function view() {
     queued = false;
@@ -29,7 +45,10 @@
   function soon() { if (!queued) { queued = true; requestAnimationFrame(view); } }
   window.addEventListener('scroll', soon, { passive: true });
   window.addEventListener('resize', soon);
-  f.addEventListener('load', view);
+  f.addEventListener('load', function () { overlap(); view(); });
+  window.addEventListener('load', function () { overlap(); view(); });
+  setTimeout(function () { overlap(); view(); }, 1500);
+  window.addEventListener('resize', function () { overlap(); });
   window.addEventListener('message', function (e) {
     if (e.origin !== ORIGIN || !e.data || e.source !== f.contentWindow) return;
     if (e.data.type === 'aleron-po-height' && e.data.h > 0) { f.style.height = Math.ceil(e.data.h) + 'px'; soon(); }
