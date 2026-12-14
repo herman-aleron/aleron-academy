@@ -174,7 +174,7 @@ summary:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
 .eq li{margin-bottom:4px}
 .slabs>span{overflow:hidden;overflow-wrap:anywhere}
 @media(max-width:600px){.slabs .nm{display:none}}
-.embedded .nav{position:relative;will-change:transform}
+.embedded .nav{position:relative;will-change:transform;transition:opacity .15s}
 html.embedded body{padding-top:var(--tpad,0px);background:linear-gradient(var(--blk),var(--blk)) top/100% var(--tpad,0px) no-repeat,var(--bg)}
 html{scroll-padding-top:56px}
 .tbc{display:inline-block;background:#fff3cd;color:#6b4a00;border:1px dashed #d9a400;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:600}
@@ -314,10 +314,13 @@ new ResizeObserver(h).observe(document.body);window.addEventListener('load',h);s
 const nv=document.querySelector('.nav');
 // aleron.co.uk header (Tilda Zero blocks): overlay header over the top of this page, and a fixed header that appears after 250px of scrolling
 const T=w=>w<480?{bar:30,ov:90,fx:58}:w<640?{bar:50,ov:130,fx:85}:w<960?{bar:60,ov:130,fx:85}:w<1200?{bar:40,ov:120,fx:85}:w<1440?{bar:50,ov:170,fx:88}:w<1920?{bar:35,ov:190,fx:92}:{bar:50,ov:240,fx:138};
-let v2=false,vt=-1e9;
+let v2=false,vt=-1e9,tm=0;
 const place=()=>{const t=T(innerWidth);const pad=v2?0:t.ov;de.style.setProperty('--tpad',pad+'px');
  const nat=pad,fixed=!v2&&(vt+t.bar>250);const want=Math.max(nat,vt+(fixed?t.fx:0));
- const max=document.body.offsetHeight-nv.offsetHeight;nv.style.transform='translateY('+(Math.min(max,want)-nat)+'px)';};
+ const max=document.body.offsetHeight-nv.offsetHeight;const tr='translateY('+(Math.min(max,want)-nat)+'px)';
+ if(v2||want<=nat){clearTimeout(tm);nv.style.transform=tr;nv.style.opacity='1';return;}
+ // pinned: hide while the page is moving, show in the right place once it stops (no jumping behind the site header)
+ nv.style.opacity='0';clearTimeout(tm);tm=setTimeout(()=>{nv.style.transform=tr;nv.style.opacity='1';},160);};
 // visible top of this frame inside the site window, from IntersectionObserver (works without help from the site)
 const S=40,vis=new Map();let sent=[];const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)vis.set(e.target,e.intersectionRect.top);else vis.delete(e.target);}
  if(v2)return;let m=Infinity;for(const v of vis.values())if(v<m)m=v;vt=m===Infinity?-1e9:m;if(vis.size&&m<=0.5)vt=0;place();},{threshold:Array.from({length:S+1},(_,i)=>i/S)});
