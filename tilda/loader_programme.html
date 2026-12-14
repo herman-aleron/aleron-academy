@@ -1,20 +1,40 @@
 <!-- Aleron Academy - programme overview, live from GitHub (herman-aleron/aleron-academy, folder programme/).
      Put this code into ONE T123 block on the page and publish once.
      The page runs in an iframe, so its styles cannot affect the site header, footer or other blocks.
-     Later changes pushed to GitHub appear on the site within ~10 minutes, no Tilda republish. -->
+     Later changes pushed to GitHub appear on the site within ~10 minutes, no Tilda republish.
+     v2: keeps the programme's section menu pinned to the top of the screen while scrolling. -->
 <iframe id="aleron-po" title="Aleron Academy programme overview"
   src="https://herman-aleron.github.io/aleron-academy/programme/"
   style="display:block;width:100%;height:4000px;border:0;overflow:hidden" scrolling="no"></iframe>
 <script>
 (function () {
   var ORIGIN = 'https://herman-aleron.github.io';
-  var HEADER = 80; // px kept free for the fixed site menu when jumping to a section
   var f = document.getElementById('aleron-po');
+  // height of a fixed site menu, if one is shown at the top of the screen (0 if the site menu is off)
+  function header() {
+    var el = document.elementFromPoint(window.innerWidth / 2, 2);
+    while (el && el !== document.body && el !== document.documentElement) {
+      var p = getComputedStyle(el).position;
+      if (p === 'fixed' || p === 'sticky') { var b = el.getBoundingClientRect().bottom; return b > 0 && b < 200 ? b : 0; }
+      el = el.parentElement;
+    }
+    return 0;
+  }
+  var queued = false;
+  function view() {
+    queued = false;
+    if (!f.contentWindow) return;
+    f.contentWindow.postMessage({ type: 'aleron-po-view', top: header() - f.getBoundingClientRect().top }, ORIGIN);
+  }
+  function soon() { if (!queued) { queued = true; requestAnimationFrame(view); } }
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  f.addEventListener('load', view);
   window.addEventListener('message', function (e) {
     if (e.origin !== ORIGIN || !e.data || e.source !== f.contentWindow) return;
-    if (e.data.type === 'aleron-po-height' && e.data.h > 0) f.style.height = Math.ceil(e.data.h) + 'px';
+    if (e.data.type === 'aleron-po-height' && e.data.h > 0) { f.style.height = Math.ceil(e.data.h) + 'px'; soon(); }
     if (e.data.type === 'aleron-po-scroll') {
-      var top = f.getBoundingClientRect().top + window.pageYOffset + e.data.y - HEADER;
+      var top = f.getBoundingClientRect().top + window.pageYOffset + e.data.y - header();
       window.scrollTo({ top: top, behavior: 'smooth' });
     }
   });
